@@ -6,6 +6,7 @@
         "package/mutation-testing",
         "package/inertia-vue",
         "package/laravel-inertia",
-        "package/filament"
+        "package/filament",
+        "package/design-system"
     ]
 }
